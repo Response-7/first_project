@@ -1,0 +1,61 @@
+tmp_data.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Виртуальное окружение Conda
+conda-envs/
+.conda/
+conda-meta/
+.env/
+.envrc
+
+# Виртуальное окружение Python
+env/
+venv/
+.venv/
+*.env
+*.pyenv
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Файлы для кеширования
+__pycache__/
+*.py[cod]
+.condarc
+*.egg-info/
+*.egg
+
+# Mypy (статический анализатор)
+.mypy_cache/
+
+# Ruff, Black, isort, flake8
+.ruff_cache/
+.black-cache/
+.isort.cache/
+
+# Файлы среды разработки
+.idea/
+.vscode/
+*.iml
+
+# Отчёты и заметки
+notebooks/output/
+results/
+reports/
+
+# Логи и временные файлы
+data/output/
+*.log
+*.bak
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store        # macOS
+Thumbs.db        # Windows
+ehthumbs.db      # Windows
+Desktop.ini      # Windows
