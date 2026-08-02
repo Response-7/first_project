@@ -1,0 +1,8 @@
+name: git_edu_env
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.13
+  - python-dotenv>=1.2.1
+  - pip
